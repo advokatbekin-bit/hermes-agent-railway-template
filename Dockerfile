@@ -1,4 +1,4 @@
-FROM nousresearch/hermes-agent:v1.0.6
+FROM nousresearch/hermes-agent:v1.0.7
 
 COPY --chmod=0755 docker-entrypoint.sh /usr/local/bin/hermes-railway-entrypoint
 
